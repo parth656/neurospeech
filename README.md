@@ -9,6 +9,8 @@ app_port: 8501
 
 # NeuroSpeech Therapy Pro
 
+> **Status: earlier version, superseded by [speechh](https://github.com/parth656/speechh)** (the later NeuroSpeech Coach). This repo is kept because the Hugging Face Space above is built from it; new work happens in `speechh`.
+
 NeuroSpeech is an AI-assisted speech-practice application for articulation and speech-flow exercises. It combines audio capture or upload, Whisper transcription, IPA-based word feedback, speech-rate and pause analysis, and local session-history features.
 
 **Live demo:** https://huggingface.co/spaces/parthbijpuriya/neurospeech
